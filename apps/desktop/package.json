@@ -1,0 +1,40 @@
+{
+  "name": "@agentx/desktop",
+  "version": "0.1.0",
+  "author": "dfwgj <Deepractice.ai>",
+  "description": "AgentX Desktop Application",
+  "scripts": {
+    "web-dev": "vite",
+    "web-build": "vite build",
+    "web-preview": "vite preview",
+    "tauri-dev": "pnpm tauri dev",
+    "tauri-build": "pnpm tauri build",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@agentx/config": "workspace:*",
+    "@agentx/core": "workspace:*",
+    "@agentx/logger": "workspace:*",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.17",
+    "less": "^4.2.0",
+    "postcss": "^8.4.33",
+    "postcss-pxtorem": "^6.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.3",
+    "rimraf": "^5.0.5",
+    "tailwindcss": "^3.4.1",
+    "terser": "^5.27.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  }
+}

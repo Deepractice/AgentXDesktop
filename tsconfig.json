@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@agentx/core": ["packages/core/src"],
+      "@agentx/logger": ["packages/logger/src"],
+      "@agentx/config": ["packages/config/src"]
+    }
+  },
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/logger" },
+    { "path": "./packages/config" },
+    { "path": "./apps/desktop" }
+  ]
+}
